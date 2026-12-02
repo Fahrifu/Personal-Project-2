@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Third Layer | Transparent Overlay</title>
+    <link rel="stylesheet" href="/overlay.css">
+  </head>
+  <body>
+    <div id="overlayRoot" class="overlay-root left theme-indigo">
+      <div id="lowerThird" class="lower-third">
+        <div class="stripe"></div>
+        <div class="player-number" id="ovNumber">01</div>
+        <div class="content">
+          <div class="overline" id="ovHeadline">PLAYER SPOTLIGHT</div>
+          <div class="player-name" id="ovName">PLAYER</div>
+          <div class="details"><span id="ovTeam">TEAM</span><span class="bullet">◆</span><span id="ovRole">ROLE</span><span class="bullet">◆</span><span id="ovStat">STAT</span></div>
+        </div>
+        <div class="edge-accent"></div>
+      </div>
+      <div id="teamIntro" class="team-intro" aria-label="Team introduction">
+        <div class="team-kicker">TEAM INTRODUCTION / THIRD LAYER</div>
+        <div id="introTeam" class="intro-team">TEAM NAME</div>
+        <div id="introRoster" class="intro-roster"></div>
+        <div class="intro-rule"></div>
+      </div>
+      <div id="scoreboard" class="match-board" aria-label="Match scoreboard">
+        <div class="match-head"><span id="matchTitle">LIVE MATCH</span><span id="matchRound">MAP 1</span></div>
+        <div class="match-line"><span id="scoreHome" class="match-team home">HOME</span>
+          <div class="match-score"><span id="homePoints">0</span><b>:</b><span id="awayPoints">0</span></div><span id="scoreAway" class="match-team away">AWAY</span>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/overlay.js"></script>
+  </body>
+</html>

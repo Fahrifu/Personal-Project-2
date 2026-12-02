@@ -1,0 +1,21 @@
+{
+  "name": "third-layer",
+  "version": "4.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Local OBS Studio esports broadcast graphics controller: player lower-thirds, team introductions, scoreboard, presets and automation",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "check": "node --check src/server.js && node --check src/state.js && node --check src/automation.js && node --check public/dashboard.js && node --check public/overlay.js && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "obs-websocket-js": "^5.0.6",
+    "ws": "^8.18.0"
+  }
+}

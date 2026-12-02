@@ -1,0 +1,23 @@
+[
+  {
+    "id": "preset-default",
+    "name": "Player Spotlight",
+    "theme": "indigo",
+    "position": "left",
+    "headline": "PLAYER SPOTLIGHT"
+  },
+  {
+    "id": "preset-mvp",
+    "name": "Match MVP",
+    "theme": "gold",
+    "position": "right",
+    "headline": "MATCH MVP"
+  },
+  {
+    "id": "preset-interview",
+    "name": "Post-match Interview",
+    "theme": "ice",
+    "position": "left",
+    "headline": "POST-MATCH INTERVIEW"
+  }
+]
