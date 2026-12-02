@@ -24,7 +24,6 @@ The project originated as a dedicated lower-third controller and evolved into a 
 - [Troubleshooting](#troubleshooting)
 - [Development roadmap](#development-roadmap)
 - [Further improvements](#further-improvements)
-- [Documentation and project evidence](#documentation-and-project-evidence)
 
 ## Features
 
@@ -67,7 +66,7 @@ Select a player and click **Take Live** to inspect the preview. Use **Hide** to 
 
 For development with automatic server restart, run `npm run dev` instead of `npm start`.
 
-The initial GitHub repository is [Fahrifu/Personal-Project](https://github.com/Fahrifu/Personal-Project). The distributed v4.0.1 archive is the source baseline for this README; the older GitHub history should not be assumed to contain the same version.
+The initial GitHub repository is [Fahrifu/Personal-Project](https://github.com/Fahrifu/Personal-Project-2). The distributed v4.0.1 archive is the source baseline for this README; the older GitHub history should not be assumed to contain the same version.
 
 ## OBS Studio setup
 
@@ -302,8 +301,6 @@ The educational development plan allocates 50 hours across six phases. These are
 | 5. Automation and system refinement | 7 | Timers, scene rules, shortcuts and recovery logic. |
 | 6. Testing and documentation | 5 | Automated verification, manual test plan and source handover. |
 | **Total** | **50** | |
-
-The original Phase 1 GitHub log records five hours on 3 September 2026. Later planned allocations do not prove actual hours or individual contributions. Keep those records in the accompanying academic development log.
 
 ## Further improvements
 
