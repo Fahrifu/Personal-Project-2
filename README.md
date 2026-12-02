@@ -312,10 +312,6 @@ The educational development plan allocates 50 hours across six phases. These are
 6. **Distribution:** synchronize the source repository, improve release management and provide a simpler installation or desktop packaging workflow.
 7. **Security and diagnostics:** add persistent logs and appropriate authentication, authorization and protected communication before any networked multi-operator deployment.
 
-## License and attribution
-
-The supplied v4.0.1 archive is marked private in `package.json` and contains no project license file. Do not assume permission to redistribute it under an open-source license. Third-party dependencies retain their respective licenses.
-
 ---
 
 **Third Layer v4.0.1** — educational esports broadcast graphics prototype · source handover, 8 November 2026 · README revision, 2 December 2026.
